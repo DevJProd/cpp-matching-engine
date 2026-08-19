@@ -1,0 +1,7 @@
+build/
+*.o
+*.out
+simulacro1
+simulacro.md
+simulacro1-registro-aprendizaje.md
+images/
